@@ -66,7 +66,7 @@ fl_train <- function(cv_setup = cv_df[[1]],
           dplyr::bind_cols(holdout[c("indID", "known_offender",
                                       "known_non_offender")]) |>
           dplyr::mutate(holdout = 1,
-                        common_seed = b,
+                        common_seed = y,
                         bag = b,
                         id = z)
       }
